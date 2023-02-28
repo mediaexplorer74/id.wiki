@@ -6,7 +6,7 @@ These are instructions on how to flash or install stock firmware on any Windows 
 
 Note: This tool is designed to work on Windows 8 and Windows 10 Phone Only. If you are Android Device Holder, then this tool is not meant for you.
 
-Use Windows Phone Image Designer Tool
+## Use Windows Phone Image Designer Tool
 
   1. [Download](https://androiddatahost.com/wpidd) and extract Phone Image Designer Tool on your Windows Computer. After Extracting you will be able to see the following files: 
 
@@ -68,7 +68,9 @@ Use Windows Phone Image Designer Tool
 
 
 Congratulations! Post Rebooting the device you are ready to use it normally.
-Notes
+
+
+## Notes
 
 [*] The Above Tool was tested working while flashing the stock firmware on Karbonn Wind 4 Smartphone.
 
